@@ -143,4 +143,4 @@ git clone https://github.com/tluo-github/zhiliang.git && cd zhiliang
 
 ## 授權條款
 
-[MIT](LICENSE)
+[MIT + No Capture License (MITNC-1.1)](LICENSE)

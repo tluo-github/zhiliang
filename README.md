@@ -179,4 +179,4 @@ swift scripts/make-icon.swift
 
 ## License
 
-[MIT](LICENSE)
+[MIT + No Capture License (MITNC-1.1)](LICENSE)
